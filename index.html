@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TONYCHI LUXURY WEARS — Lagos, Nigeria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --obsidian:#0A0A0A; --charcoal:#111111; --panel:#161616;
+      --gold:#C9A84C; --gold-light:#E2C97E; --gold-mute:#7A6230;
+      --cream:#F5F0E8; --cream-dim:#D8D0C0; --white:#FFFFFF;
+      --serif:'Cormorant Garamond',Georgia,serif;
+      --sans:'Montserrat',Arial,sans-serif;
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{background:var(--obsidian);color:var(--cream);font-family:var(--sans);font-weight:300;overflow-x:hidden;}
+    a{text-decoration:none;color:inherit;}
+    ul{list-style:none;}
+
+    /* ── CSS FASHION VISUALS ── */
+    /* These are pure CSS illustrations - no external images needed */
+
+    /* HERO BACKGROUND - dramatic fabric/texture effect */
+    .hero-bg {
+      position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 40%, rgba(201,168,76,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 80% at 85% 60%, rgba(201,168,76,0.05) 0%, transparent 50%),
+        linear-gradient(160deg, #0a0a0a 0%, #1a1308 35%, #0f0c05 55%, #0a0a0a 100%);
+    }
+    /* Fabric weave texture overlay */
+    .hero-bg::before {
+      content:'';position:absolute;inset:0;
+      background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(201,168,76,0.015) 3px, rgba(201,168,76,0.015) 4px),
+        repeating-linear-gradient(90deg, transparent, transparent 3px, rgba(201,168,76,0.015) 3px, rgba(201,168,76,0.015) 4px);
+    }
+    /* Silhouette of a suited figure on right side */
+    .hero-bg::after {
+      content:'';position:absolute;
+      right:8%;bottom:0;
+      width:320px;height:85%;
+      background:
+        /* Head */
+        radial-gradient(ellipse 55px 65px at 50% 6%, rgba(30,20,5,0.95) 70%, transparent 100%),
+        /* Neck */
+        linear-gradient(180deg, rgba(20,14,3,0.9) 0%, rgba(20,14,3,0.9) 100%),
+        /* Shoulders wide */
+        radial-gradient(ellipse 100% 15% at 50% 15%, rgba(15,10,2,0.92) 60%, transparent 100%),
+        /* Body/suit */
+        linear-gradient(180deg, rgba(12,8,1,0.88) 12%, rgba(20,14,3,0.85) 60%, rgba(8,5,0,0.9) 100%);
+      clip-path: polygon(
+        35% 0%, 65% 0%,
+        70% 3%, 72% 5%,
+        85% 8%, 100% 12%,
+        98% 35%, 95% 60%,
+        93% 80%, 91% 100%,
+        9% 100%, 7% 80%,
+        5% 60%, 2% 35%,
+        0% 12%, 15% 8%,
+        28% 5%, 30% 3%
+      );
+      filter:blur(1px);
+      opacity:0.7;
+    }
+
+    /* ABOUT IMAGE - tailor/atelier CSS art */
+    .about-css-img {
+      width:100%;height:100%;min-height:500px;
+      position:relative;overflow:hidden;
+      background:linear-gradient(160deg,#0d0b07 0%,#1a1308 40%,#0f0d08 100%);
+    }
+    .about-css-img::before {
+      content:'';position:absolute;inset:0;
+      background:
+        /* Fabric bolt diagonal stripes */
+        repeating-linear-gradient(45deg,
+          rgba(201,168,76,0.04) 0px, rgba(201,168,76,0.04) 1px,
+          transparent 1px, transparent 12px),
+        repeating-linear-gradient(-45deg,
+          rgba(201,168,76,0.02) 0px, rgba(201,168,76,0.02) 1px,
+          transparent 1px, transparent 18px),
+        radial-gradient(ellipse 60% 70% at 55% 50%, rgba(201,168,76,0.06) 0%, transparent 70%);
+    }
+    /* Tailor silhouette */
+    .about-css-img::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:200px;height:82%;
+      background:linear-gradient(180deg,#1e1508 0%,#0d0a04 100%);
+      clip-path:polygon(
+        38% 0%,62% 0%,68% 4%,
+        80% 7%,90% 10%,92% 30%,
+        88% 55%,85% 100%,
+        15% 100%,12% 55%,
+        8% 30%,10% 10%,
+        20% 7%,32% 4%
+      );
+      opacity:0.85;
+      filter:drop-shadow(0 0 30px rgba(201,168,76,0.15));
+    }
+    .about-figure-label {
+      position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+      font-family:var(--serif);font-size:0.85rem;font-style:italic;
+      color:rgba(201,168,76,0.5);letter-spacing:0.2em;white-space:nowrap;
+      z-index:2;
+    }
+
+    /* COLLECTION CARD VISUALS - each unique CSS fashion illustration */
+    .css-fashion {
+      width:100%;height:100%;
+      position:relative;overflow:hidden;
+    }
+
+    /* Executive Suit 1 */
+    .cf-exec1 {
+      background:linear-gradient(160deg,#0c0c0c 0%,#1a1510 50%,#0a0a0a 100%);
+    }
+    .cf-exec1::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 30%,rgba(201,168,76,0.07) 0%,transparent 70%),
+        repeating-linear-gradient(90deg,rgba(201,168,76,0.03) 0px,rgba(201,168,76,0.03) 1px,transparent 1px,transparent 20px);
+    }
+    .cf-exec1::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:55%;height:88%;
+      background:linear-gradient(180deg,#1c1208 0%,#141008 60%,#0a0700 100%);
+      clip-path:polygon(30% 0%,70% 0%,78% 5%,88% 8%,90% 35%,87% 65%,84% 100%,16% 100%,13% 65%,10% 35%,12% 8%,22% 5%);
+      box-shadow:0 0 40px rgba(201,168,76,0.1);
+    }
+
+    /* Agbada */
+    .cf-agbada {
+      background:linear-gradient(145deg,#0a0800 0%,#1f1505 40%,#0d0a02 100%);
+    }
+    .cf-agbada::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 40%,rgba(201,168,76,0.12) 0%,transparent 65%),
+        repeating-linear-gradient(30deg,rgba(201,168,76,0.04) 0px,rgba(201,168,76,0.04) 1px,transparent 1px,transparent 15px);
+    }
+    .cf-agbada::after {
+      content:'';position:absolute;
+      left:10%;bottom:0;
+      width:80%;height:90%;
+      background:radial-gradient(ellipse 100% 80% at 50% 20%,rgba(201,168,76,0.15) 0%,rgba(30,20,5,0.95) 50%,rgba(10,7,0,0.98) 100%);
+      clip-path:polygon(10% 0%,90% 0%,100% 15%,100% 100%,0% 100%,0% 15%);
+      box-shadow:inset 0 0 60px rgba(201,168,76,0.08);
+    }
+
+    /* Men's blazer */
+    .cf-blazer {
+      background:linear-gradient(150deg,#0a0a0a 0%,#151210 50%,#0c0a08 100%);
+    }
+    .cf-blazer::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 50% 40% at 45% 25%,rgba(201,168,76,0.06) 0%,transparent 60%),
+        repeating-linear-gradient(-30deg,rgba(255,255,255,0.01) 0px,rgba(255,255,255,0.01) 1px,transparent 1px,transparent 8px);
+    }
+    .cf-blazer::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:60%;height:85%;
+      background:linear-gradient(175deg,#1a1610 0%,#0f0c08 50%,#0a0800 100%);
+      clip-path:polygon(28% 0%,72% 0%,82% 6%,90% 10%,88% 40%,85% 70%,82% 100%,18% 100%,15% 70%,12% 40%,10% 10%,18% 6%);
+    }
+
+    /* Luxury gown */
+    .cf-gown {
+      background:linear-gradient(170deg,#080508 0%,#120d15 40%,#0a0a0a 100%);
+    }
+    .cf-gown::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 60% 80% at 50% 50%,rgba(201,168,76,0.06) 0%,transparent 70%),
+        repeating-linear-gradient(160deg,rgba(201,168,76,0.025) 0px,rgba(201,168,76,0.025) 1px,transparent 1px,transparent 10px);
+    }
+    .cf-gown::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:65%;height:92%;
+      background:linear-gradient(180deg,#1a0f1f 0%,#120a18 35%,#0a0610 60%,#060408 100%);
+      clip-path:polygon(35% 0%,65% 0%,72% 4%,78% 8%,80% 25%,75% 45%,85% 65%,90% 85%,90% 100%,10% 100%,10% 85%,15% 65%,25% 45%,20% 25%,22% 8%,28% 4%);
+      box-shadow:0 0 50px rgba(201,168,76,0.08);
+    }
+
+    /* Women's aso-oke */
+    .cf-asooke {
+      background:linear-gradient(145deg,#080600 0%,#1a1205 35%,#0e0a02 100%);
+    }
+    .cf-asooke::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 35%,rgba(201,168,76,0.14) 0%,transparent 65%),
+        repeating-linear-gradient(0deg,rgba(201,168,76,0.05) 0px,rgba(201,168,76,0.05) 2px,transparent 2px,transparent 14px),
+        repeating-linear-gradient(90deg,rgba(201,168,76,0.03) 0px,rgba(201,168,76,0.03) 1px,transparent 1px,transparent 18px);
+    }
+    .cf-asooke::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:70%;height:88%;
+      background:radial-gradient(ellipse 80% 60% at 50% 20%,rgba(201,168,76,0.2) 0%,rgba(25,18,3,0.95) 45%,rgba(10,7,0,0.98) 100%);
+      clip-path:polygon(20% 0%,80% 0%,90% 8%,92% 25%,88% 50%,92% 75%,90% 100%,10% 100%,8% 75%,12% 50%,8% 25%,10% 8%);
+    }
+
+    /* Evening dress */
+    .cf-evening {
+      background:linear-gradient(155deg,#070507 0%,#0f0a12 40%,#08060a 100%);
+    }
+    .cf-evening::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 55% 75% at 50% 50%,rgba(201,168,76,0.07) 0%,transparent 65%),
+        repeating-linear-gradient(135deg,rgba(255,255,255,0.008) 0px,rgba(255,255,255,0.008) 1px,transparent 1px,transparent 6px);
+    }
+    .cf-evening::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:60%;height:90%;
+      background:linear-gradient(180deg,#1a0f20 0%,#110a18 40%,#08050f 100%);
+      clip-path:polygon(38% 0%,62% 0%,70% 5%,76% 12%,74% 30%,68% 45%,78% 65%,82% 85%,80% 100%,20% 100%,18% 85%,22% 65%,32% 45%,26% 30%,24% 12%,30% 5%);
+    }
+
+    /* Imperial 1 - The Sovereign */
+    .cf-imperial1 {
+      background:linear-gradient(140deg,#080800 0%,#1a1500 30%,#100d00 60%,#080800 100%);
+    }
+    .cf-imperial1::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 70% 60% at 50% 40%,rgba(201,168,76,0.18) 0%,transparent 65%),
+        repeating-linear-gradient(60deg,rgba(201,168,76,0.05) 0px,rgba(201,168,76,0.05) 1px,transparent 1px,transparent 12px),
+        repeating-linear-gradient(-60deg,rgba(201,168,76,0.03) 0px,rgba(201,168,76,0.03) 1px,transparent 1px,transparent 18px);
+    }
+    .cf-imperial1::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:70%;height:90%;
+      background:radial-gradient(ellipse 80% 50% at 50% 15%,rgba(201,168,76,0.25) 0%,rgba(28,22,0,0.95) 40%,rgba(10,8,0,0.98) 100%);
+      clip-path:polygon(25% 0%,75% 0%,85% 8%,92% 15%,90% 40%,88% 65%,90% 85%,88% 100%,12% 100%,10% 85%,12% 65%,10% 40%,8% 15%,15% 8%);
+      box-shadow:0 0 60px rgba(201,168,76,0.15);
+    }
+
+    /* Imperial 2 - Noir */
+    .cf-noir {
+      background:linear-gradient(170deg,#050505 0%,#0a0a0a 50%,#050505 100%);
+    }
+    .cf-noir::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 50% 60% at 50% 40%,rgba(201,168,76,0.08) 0%,transparent 60%),
+        repeating-linear-gradient(0deg,rgba(201,168,76,0.02) 0px,rgba(201,168,76,0.02) 1px,transparent 1px,transparent 8px);
+    }
+    .cf-noir::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:58%;height:88%;
+      background:linear-gradient(180deg,#111111 0%,#0a0a0a 100%);
+      clip-path:polygon(30% 0%,70% 0%,80% 5%,88% 10%,86% 35%,84% 65%,82% 100%,18% 100%,16% 65%,14% 35%,12% 10%,20% 5%);
+      box-shadow:0 0 80px rgba(201,168,76,0.2),inset 0 0 30px rgba(201,168,76,0.05);
+    }
+
+    /* Imperial 3 - Gold Ascendancy */
+    .cf-gold-asc {
+      background:linear-gradient(145deg,#0a0700 0%,#201800 30%,#150f00 60%,#0a0700 100%);
+    }
+    .cf-gold-asc::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 80% 70% at 50% 40%,rgba(201,168,76,0.25) 0%,rgba(201,168,76,0.08) 40%,transparent 70%),
+        repeating-linear-gradient(45deg,rgba(201,168,76,0.06) 0px,rgba(201,168,76,0.06) 1px,transparent 1px,transparent 10px),
+        repeating-linear-gradient(-45deg,rgba(201,168,76,0.04) 0px,rgba(201,168,76,0.04) 1px,transparent 1px,transparent 15px);
+    }
+    .cf-gold-asc::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:68%;height:90%;
+      background:radial-gradient(ellipse 90% 60% at 50% 10%,rgba(201,168,76,0.35) 0%,rgba(30,22,0,0.95) 35%,rgba(12,8,0,0.98) 100%);
+      clip-path:polygon(20% 0%,80% 0%,90% 10%,95% 20%,92% 45%,88% 70%,92% 88%,90% 100%,10% 100%,8% 88%,12% 70%,8% 45%,5% 20%,10% 10%);
+      box-shadow:0 0 80px rgba(201,168,76,0.25);
+    }
+
+    /* Imperial 4 - Afro Couture */
+    .cf-afrocouture {
+      background:linear-gradient(150deg,#080605 0%,#151008 40%,#0a0806 100%);
+    }
+    .cf-afrocouture::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 60% 80% at 50% 40%,rgba(201,168,76,0.1) 0%,transparent 65%),
+        repeating-linear-gradient(15deg,rgba(201,168,76,0.04) 0px,rgba(201,168,76,0.04) 1px,transparent 1px,transparent 20px),
+        repeating-linear-gradient(105deg,rgba(201,168,76,0.025) 0px,rgba(201,168,76,0.025) 1px,transparent 1px,transparent 20px);
+    }
+    .cf-afrocouture::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:72%;height:92%;
+      background:linear-gradient(180deg,#201808 0%,#150f05 35%,#0a0700 70%,#060400 100%);
+      clip-path:polygon(15% 0%,85% 0%,92% 8%,96% 18%,94% 42%,90% 68%,94% 88%,92% 100%,8% 100%,6% 88%,10% 68%,6% 42%,4% 18%,8% 8%);
+      box-shadow:0 0 50px rgba(201,168,76,0.12);
+    }
+
+    /* Wedding */
+    .cf-wedding {
+      background:linear-gradient(155deg,#070505 0%,#120a0a 40%,#080606 100%);
+    }
+    .cf-wedding::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 65% 70% at 50% 40%,rgba(201,168,76,0.08) 0%,transparent 65%),
+        radial-gradient(ellipse 30% 40% at 70% 30%,rgba(255,255,255,0.03) 0%,transparent 50%),
+        repeating-linear-gradient(0deg,rgba(201,168,76,0.02) 0px,rgba(201,168,76,0.02) 1px,transparent 1px,transparent 12px);
+    }
+    .cf-wedding::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:78%;height:92%;
+      background:linear-gradient(180deg,#1a0808 0%,#0f0505 35%,#080303 70%,#050202 100%);
+      clip-path:polygon(28% 0%,72% 0%,80% 5%,85% 10%,82% 30%,75% 50%,88% 70%,92% 88%,92% 100%,8% 100%,8% 88%,12% 70%,25% 50%,18% 30%,15% 10%,20% 5%);
+    }
+
+    /* Gala */
+    .cf-gala {
+      background:linear-gradient(160deg,#060608 0%,#0d0c15 40%,#080810 100%);
+    }
+    .cf-gala::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 60% 65% at 50% 40%,rgba(201,168,76,0.09) 0%,transparent 60%),
+        repeating-linear-gradient(120deg,rgba(201,168,76,0.03) 0px,rgba(201,168,76,0.03) 1px,transparent 1px,transparent 14px);
+    }
+    .cf-gala::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:64%;height:90%;
+      background:linear-gradient(180deg,#14101c 0%,#0d0914 35%,#07050e 70%,#040308 100%);
+      clip-path:polygon(32% 0%,68% 0%,75% 5%,80% 10%,78% 28%,72% 45%,80% 62%,84% 82%,82% 100%,18% 100%,16% 82%,20% 62%,28% 45%,22% 28%,20% 10%,25% 5%);
+      box-shadow:0 0 40px rgba(201,168,76,0.1);
+    }
+
+    /* Aso-Ebi */
+    .cf-asoebi {
+      background:linear-gradient(140deg,#070600 0%,#181200 35%,#0d0a00 100%);
+    }
+    .cf-asoebi::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 75% 55% at 50% 35%,rgba(201,168,76,0.16) 0%,transparent 60%),
+        repeating-linear-gradient(0deg,rgba(201,168,76,0.04) 0px,rgba(201,168,76,0.04) 2px,transparent 2px,transparent 16px),
+        repeating-linear-gradient(90deg,rgba(201,168,76,0.025) 0px,rgba(201,168,76,0.025) 1px,transparent 1px,transparent 20px);
+    }
+    .cf-asoebi::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:72%;height:88%;
+      background:radial-gradient(ellipse 85% 55% at 50% 15%,rgba(201,168,76,0.22) 0%,rgba(22,17,0,0.95) 42%,rgba(8,6,0,0.98) 100%);
+      clip-path:polygon(22% 0%,78% 0%,87% 9%,92% 18%,90% 42%,86% 68%,90% 86%,88% 100%,12% 100%,10% 86%,14% 68%,10% 42%,8% 18%,13% 9%);
+    }
+
+    /* Bespoke atelier */
+    .cf-bespoke {
+      width:100%;height:100%;
+      background:linear-gradient(145deg,#0a0a08 0%,#181408 40%,#0d0c08 100%);
+      position:relative;overflow:hidden;
+    }
+    .cf-bespoke::before {
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 50% 60% at 40% 50%,rgba(201,168,76,0.08) 0%,transparent 60%),
+        /* Measuring tape / ruler lines */
+        repeating-linear-gradient(0deg,rgba(201,168,76,0.06) 0px,rgba(201,168,76,0.06) 1px,transparent 1px,transparent 25px),
+        repeating-linear-gradient(90deg,rgba(201,168,76,0.03) 0px,rgba(201,168,76,0.03) 1px,transparent 1px,transparent 25px);
+    }
+    .cf-bespoke::after {
+      content:'';position:absolute;
+      left:50%;bottom:0;transform:translateX(-50%);
+      width:55%;height:80%;
+      background:linear-gradient(180deg,#1e1808 0%,#141005 50%,#0a0800 100%);
+      clip-path:polygon(30% 0%,70% 0%,78% 5%,86% 9%,84% 35%,80% 65%,78% 100%,22% 100%,20% 65%,16% 35%,14% 9%,22% 5%);
+      box-shadow:0 0 40px rgba(201,168,76,0.1);
+    }
+
+    /* Gold shimmer accent line across images */
+    .css-fashion .shimmer-line {
+      position:absolute;top:0;left:-100%;
+      width:40%;height:100%;
+      background:linear-gradient(90deg,transparent 0%,rgba(201,168,76,0.06) 50%,transparent 100%);
+      animation:shim 4s ease-in-out infinite;
+    }
+    @keyframes shim{0%{left:-100%}60%{left:150%}100%{left:150%}}
+
+    /* Image label tag */
+    .css-fashion .img-label {
+      position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);
+      font-family:var(--serif);font-size:0.75rem;font-style:italic;
+      color:rgba(201,168,76,0.45);letter-spacing:0.2em;white-space:nowrap;
+      pointer-events:none;
+    }
+
+    /* ── LOADER ── */
+    #loader{position:fixed;inset:0;background:var(--obsidian);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 0.8s ease 0.3s,visibility 0.8s ease 0.3s;}
+    #loader.hidden{opacity:0;visibility:hidden;}
+    .loader-brand{font-family:var(--serif);font-size:1.4rem;font-weight:300;letter-spacing:0.5em;color:var(--cream);text-transform:uppercase;margin-bottom:2rem;}
+    .loader-bar{width:120px;height:1px;background:var(--gold-mute);position:relative;overflow:hidden;}
+    .loader-bar::after{content:'';position:absolute;inset:0;background:var(--gold);transform:translateX(-100%);animation:loadBar 1.6s ease forwards;}
+    @keyframes loadBar{to{transform:translateX(0);}}
+
+    /* ── NAV ── */
+    nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.4rem 4vw;display:flex;align-items:center;justify-content:space-between;transition:background 0.4s,padding 0.4s;}
+    nav.scrolled{background:rgba(10,10,10,0.96);backdrop-filter:blur(10px);padding:1rem 4vw;border-bottom:1px solid rgba(201,168,76,0.15);}
+    .nav-logo{font-family:var(--serif);font-size:1.15rem;font-weight:500;letter-spacing:0.25em;color:var(--gold);text-transform:uppercase;}
+    .nav-logo span{color:var(--cream);font-weight:300;}
+    .nav-links{display:flex;gap:2.5rem;}
+    .nav-links a{font-size:0.65rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--cream-dim);position:relative;transition:color 0.3s;}
+    .nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--gold);transition:width 0.3s;}
+    .nav-links a:hover{color:var(--gold);}
+    .nav-links a:hover::after{width:100%;}
+    .nav-cta{font-size:0.65rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:0.55rem 1.4rem;transition:background 0.3s,color 0.3s;}
+    .nav-cta:hover{background:var(--gold);color:var(--obsidian);}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none;}
+    .hamburger span{display:block;width:24px;height:1px;background:var(--gold);}
+    .mobile-menu{display:none;position:fixed;inset:0;background:var(--obsidian);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;}
+    .mobile-menu.open{display:flex;}
+    .mobile-menu a{font-family:var(--serif);font-size:2rem;font-weight:300;letter-spacing:0.1em;color:var(--cream);transition:color 0.3s;}
+    .mobile-menu a:hover{color:var(--gold);}
+    .mobile-close{position:absolute;top:1.6rem;right:4vw;font-size:1.8rem;color:var(--gold);cursor:pointer;background:none;border:none;}
+
+    /* ── UTILITIES ── */
+    .section-label{font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.35em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;}
+    .section-title{font-family:var(--serif);font-size:clamp(2.4rem,5vw,4rem);font-weight:300;line-height:1.1;color:var(--cream);}
+    .section-title em{font-style:italic;color:var(--gold-light);}
+    .divider{width:60px;height:1px;background:var(--gold);margin:2rem 0;}
+    .btn-primary{display:inline-flex;align-items:center;gap:0.6rem;padding:1rem 2.4rem;background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:var(--sans);font-size:0.7rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;cursor:pointer;transition:background 0.35s,color 0.35s;}
+    .btn-primary:hover{background:var(--gold);color:var(--obsidian);}
+    .btn-solid{display:inline-flex;align-items:center;gap:0.6rem;padding:1rem 2.4rem;background:var(--gold);border:1px solid var(--gold);color:var(--obsidian);font-family:var(--sans);font-size:0.7rem;font-weight:600;letter-spacing:0.25em;text-transform:uppercase;cursor:pointer;transition:background 0.35s,color 0.35s;}
+    .btn-solid:hover{background:transparent;color:var(--gold);}
+
+    /* ── HERO ── */
+    #hero{position:relative;height:100vh;min-height:700px;display:flex;align-items:center;overflow:hidden;}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(105deg,rgba(10,10,10,0.92) 0%,rgba(10,10,10,0.6) 55%,rgba(10,10,10,0.25) 100%);z-index:1;}
+    .gold-rule{position:absolute;left:4vw;top:0;bottom:0;width:1px;background:var(--gold-mute);overflow:hidden;z-index:2;}
+    .gold-rule::after{content:'';position:absolute;top:0;left:0;right:0;height:0;background:var(--gold);animation:goldPour 2s cubic-bezier(0.25,0.46,0.45,0.94) 0.5s forwards;}
+    @keyframes goldPour{to{height:100%;}}
+    .hero-content{position:relative;z-index:3;padding:0 8vw;max-width:800px;}
+    .hero-eyebrow{font-family:var(--sans);font-size:0.6rem;font-weight:500;letter-spacing:0.5em;text-transform:uppercase;color:var(--gold);margin-bottom:1.8rem;opacity:0;animation:fadeUp 0.8s ease 1.2s forwards;}
+    .hero-name{font-family:var(--serif);font-size:clamp(3rem,7vw,6.5rem);font-weight:300;line-height:0.95;letter-spacing:0.02em;color:var(--white);text-transform:uppercase;margin-bottom:1.5rem;opacity:0;animation:fadeUp 0.9s ease 1.4s forwards;}
+    .hero-name .accent{color:var(--gold);font-style:italic;}
+    .hero-tagline{font-family:var(--serif);font-size:clamp(1.1rem,2.2vw,1.6rem);font-weight:300;font-style:italic;color:var(--cream-dim);margin-bottom:3rem;opacity:0;animation:fadeUp 0.9s ease 1.6s forwards;}
+    .hero-actions{display:flex;gap:1.2rem;flex-wrap:wrap;opacity:0;animation:fadeUp 0.9s ease 1.8s forwards;}
+    .hero-scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:0.5rem;opacity:0;animation:fadeUp 0.8s ease 2.2s forwards;z-index:3;}
+    .hero-scroll span{font-size:0.55rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold-mute);}
+    .scroll-line{width:1px;height:50px;background:var(--gold-mute);position:relative;overflow:hidden;}
+    .scroll-line::after{content:'';position:absolute;top:-100%;left:0;right:0;height:100%;background:var(--gold);animation:scrollDrop 1.8s ease-in-out infinite 2.5s;}
+    @keyframes scrollDrop{0%{top:-100%}100%{top:100%}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+    /* ── ABOUT ── */
+    #about{display:grid;grid-template-columns:1fr 1fr;min-height:80vh;}
+    .about-image-wrap{position:relative;overflow:hidden;}
+    .about-image-wrap:hover .about-css-img::after{transform:translateX(-50%) scale(1.04);}
+    .about-content{background:var(--charcoal);padding:8rem 6vw 8rem 4vw;display:flex;flex-direction:column;justify-content:center;}
+    .about-content p{font-family:var(--serif);font-size:1.15rem;font-weight:300;line-height:1.85;color:var(--cream-dim);margin-bottom:1.2rem;}
+    .about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem;padding-top:3rem;border-top:1px solid rgba(201,168,76,0.2);}
+    .stat-num{font-family:var(--serif);font-size:2.8rem;font-weight:300;color:var(--gold);line-height:1;}
+    .stat-label{font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--cream-dim);margin-top:0.4rem;}
+
+    /* ── COLLECTIONS ── */
+    #collections{background:var(--obsidian);padding:8rem 4vw;}
+    .collections-header{text-align:center;margin-bottom:5rem;}
+    .collections-header .divider{margin:2rem auto;}
+    .cat-tabs{display:flex;justify-content:center;flex-wrap:wrap;border-bottom:1px solid rgba(201,168,76,0.15);margin-bottom:4rem;}
+    .cat-tab{font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--cream-dim);padding:1rem 1.8rem;cursor:pointer;border-bottom:2px solid transparent;transition:color 0.3s,border-color 0.3s;background:none;border-top:none;border-left:none;border-right:none;}
+    .cat-tab:hover{color:var(--gold);}
+    .cat-tab.active{color:var(--gold);border-bottom-color:var(--gold);}
+    .cat-panel{display:none;}
+    .cat-panel.active{display:block;}
+    .collection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;}
+    .collection-grid.wide{grid-template-columns:repeat(4,1fr);}
+    .collection-card{position:relative;overflow:hidden;aspect-ratio:3/4;cursor:pointer;}
+    .collection-card .css-fashion{transition:transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94);}
+    .collection-card:hover .css-fashion{transform:scale(1.06);}
+    .card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,0.95) 0%,transparent 55%);opacity:0;transition:opacity 0.5s;z-index:2;}
+    .collection-card:hover .card-overlay{opacity:1;}
+    .card-info{position:absolute;bottom:0;left:0;right:0;padding:2rem 1.8rem;transform:translateY(20px);opacity:0;transition:transform 0.5s,opacity 0.5s;z-index:3;}
+    .collection-card:hover .card-info{transform:translateY(0);opacity:1;}
+    .card-info h3{font-family:var(--serif);font-size:1.4rem;font-weight:300;color:var(--white);margin-bottom:0.4rem;}
+    .card-info p{font-size:0.65rem;letter-spacing:0.1em;color:var(--cream-dim);margin-bottom:1rem;}
+    .card-info .card-btn{font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:2px;}
+    .card-badge{position:absolute;top:1.2rem;right:1.2rem;background:var(--gold);color:var(--obsidian);font-size:0.55rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;padding:0.4rem 0.8rem;z-index:4;}
+    .collection-cta{text-align:center;margin-top:4rem;}
+
+    /* ── MARQUEE ── */
+    .marquee-strip{background:var(--gold);overflow:hidden;padding:1rem 0;}
+    .marquee-track{display:flex;gap:3rem;animation:marquee 25s linear infinite;width:max-content;}
+    .marquee-track span{font-family:var(--serif);font-size:1rem;font-weight:400;font-style:italic;color:var(--obsidian);white-space:nowrap;}
+    .marquee-dot{display:inline-block;width:4px;height:4px;background:var(--obsidian);border-radius:50%;vertical-align:middle;margin:0 0.5rem;}
+    @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* ── SERVICES ── */
+    #services{background:var(--charcoal);padding:8rem 4vw;}
+    .services-inner{max-width:1200px;margin:0 auto;}
+    .services-header{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;margin-bottom:5rem;}
+    .services-header p{font-family:var(--serif);font-size:1.15rem;font-weight:300;font-style:italic;color:var(--cream-dim);line-height:1.8;}
+    .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(201,168,76,0.1);}
+    .service-card{background:var(--charcoal);padding:3.5rem 3rem;position:relative;}
+    .service-card::before{content:'';position:absolute;bottom:0;left:3rem;width:0;height:1px;background:var(--gold);transition:width 0.5s;}
+    .service-card:hover{background:#141414;}
+    .service-card:hover::before{width:calc(100% - 6rem);}
+    .service-num{font-family:var(--serif);font-size:3.5rem;font-weight:300;color:rgba(201,168,76,0.15);line-height:1;margin-bottom:1.5rem;}
+    .service-card h3{font-family:var(--serif);font-size:1.5rem;font-weight:400;color:var(--cream);margin-bottom:1rem;}
+    .service-card p{font-size:0.85rem;line-height:1.8;color:var(--cream-dim);font-weight:300;}
+    .service-card ul{margin-top:1.2rem;}
+    .service-card ul li{font-size:0.8rem;color:var(--gold);padding:0.3rem 0;padding-left:1rem;position:relative;}
+    .service-card ul li::before{content:'—';position:absolute;left:0;color:var(--gold-mute);font-size:0.7rem;}
+
+    /* ── PROCESS ── */
+    #process{background:var(--obsidian);padding:8rem 4vw;}
+    .process-inner{max-width:1200px;margin:0 auto;}
+    .process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:5rem;}
+    .process-step{background:var(--panel);padding:3rem 2.5rem;position:relative;}
+    .process-step::after{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.5s ease;}
+    .process-step:hover::after{transform:scaleX(1);}
+    .step-num{font-family:var(--serif);font-size:4rem;font-weight:300;color:rgba(201,168,76,0.12);line-height:1;margin-bottom:1.5rem;}
+    .process-step h3{font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--cream);margin-bottom:1rem;}
+    .process-step p{font-size:0.82rem;line-height:1.75;color:var(--cream-dim);font-weight:300;}
+
+    /* ── TESTIMONIALS ── */
+    #testimonials{background:var(--panel);padding:8rem 4vw;}
+    .testimonials-inner{max-width:900px;margin:0 auto;text-align:center;}
+    .testimonials-inner .divider{margin:2rem auto;}
+    .testimonial-slider{position:relative;margin-top:4rem;min-height:280px;}
+    .testimonial-slide{display:none;animation:fadeSlide 0.6s ease;}
+    .testimonial-slide.active{display:block;}
+    @keyframes fadeSlide{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .quote-mark{font-family:var(--serif);font-size:6rem;line-height:0.5;color:var(--gold);opacity:0.3;margin-bottom:1.5rem;}
+    .testimonial-text{font-family:var(--serif);font-size:clamp(1.2rem,2.5vw,1.7rem);font-weight:300;font-style:italic;line-height:1.7;color:var(--cream);margin-bottom:2.5rem;}
+    .testimonial-author{font-size:0.65rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);}
+    .testimonial-role{font-size:0.6rem;letter-spacing:0.1em;color:var(--cream-dim);margin-top:0.3rem;}
+    .slider-controls{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:3rem;}
+    .slider-btn{width:44px;height:44px;background:none;border:1px solid rgba(201,168,76,0.3);color:var(--gold);cursor:pointer;transition:border-color 0.3s,background 0.3s;display:flex;align-items:center;justify-content:center;font-size:1rem;}
+    .slider-btn:hover{border-color:var(--gold);background:rgba(201,168,76,0.1);}
+    .slider-dots{display:flex;gap:0.5rem;}
+    .slider-dot{width:20px;height:1px;background:rgba(201,168,76,0.3);cursor:pointer;transition:background 0.3s,width 0.3s;}
+    .slider-dot.active{background:var(--gold);width:40px;}
+
+    /* ── CONTACT ── */
+    #contact{background:var(--charcoal);padding:8rem 4vw;}
+    .contact-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:6rem;align-items:start;}
+    .contact-info .divider{margin:2rem 0;}
+    .contact-info p{font-family:var(--serif);font-size:1.1rem;font-weight:300;font-style:italic;color:var(--cream-dim);line-height:1.8;margin-bottom:2.5rem;}
+    .contact-detail{display:flex;align-items:flex-start;gap:1.2rem;margin-bottom:1.8rem;}
+    .contact-icon{width:44px;height:44px;border:1px solid rgba(201,168,76,0.3);display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--gold);flex-shrink:0;}
+    .contact-detail-text label{display:block;font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-mute);margin-bottom:0.3rem;}
+    .contact-detail-text a,.contact-detail-text span{font-family:var(--serif);font-size:1.05rem;color:var(--cream);transition:color 0.3s;}
+    .contact-detail-text a:hover{color:var(--gold);}
+    .wa-btn{display:inline-flex;align-items:center;gap:0.7rem;padding:1rem 2rem;background:#25D366;color:#fff;font-size:0.7rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;margin-top:2rem;transition:background 0.3s;}
+    .wa-btn:hover{background:#1da851;color:#fff;}
+    .contact-form{display:flex;flex-direction:column;gap:1.2rem;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+    .form-group{display:flex;flex-direction:column;gap:0.5rem;}
+    .form-group label{font-size:0.6rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-mute);}
+    .form-group input,.form-group select,.form-group textarea{background:rgba(255,255,255,0.03);border:none;border-bottom:1px solid rgba(201,168,76,0.2);color:var(--cream);font-family:var(--serif);font-size:1rem;font-weight:300;padding:0.85rem 0;outline:none;transition:border-color 0.3s;resize:none;-webkit-appearance:none;}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-bottom-color:var(--gold);}
+    .form-group select option{background:var(--charcoal);}
+    .form-group textarea{min-height:120px;}
+    .form-note{font-size:0.7rem;color:var(--cream-dim);margin-top:0.5rem;}
+    .form-success{display:none;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);padding:1.2rem 1.5rem;font-family:var(--serif);font-style:italic;color:var(--gold);margin-top:1rem;}
+
+    /* ── FOOTER ── */
+    footer{background:#050505;padding:4rem 4vw 2rem;}
+    .footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(201,168,76,0.12);margin-bottom:2rem;}
+    .footer-brand .nav-logo{font-size:1rem;margin-bottom:1.2rem;display:block;}
+    .footer-brand p{font-family:var(--serif);font-size:0.9rem;font-weight:300;font-style:italic;color:var(--cream-dim);line-height:1.7;}
+    .footer-col h4{font-size:0.6rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;}
+    .footer-col ul li{margin-bottom:0.7rem;}
+    .footer-col ul li a{font-size:0.82rem;color:var(--cream-dim);transition:color 0.3s;}
+    .footer-col ul li a:hover{color:var(--gold);}
+    .footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
+    .footer-copy{font-size:0.65rem;color:rgba(216,208,192,0.4);letter-spacing:0.05em;}
+    .footer-socials{display:flex;gap:1.2rem;}
+    .footer-socials a{font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(216,208,192,0.4);transition:color 0.3s;}
+    .footer-socials a:hover{color:var(--gold);}
+
+    /* ── FLOATING WA ── */
+    .float-wa{position:fixed;bottom:2rem;right:2rem;z-index:500;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.3s;}
+    .float-wa:hover{transform:scale(1.1);}
+    .float-wa-pulse{position:absolute;inset:-4px;border-radius:50%;border:2px solid #25D366;animation:waPulse 2s ease-out infinite;}
+    @keyframes waPulse{0%{transform:scale(1);opacity:0.7}100%{transform:scale(1.5);opacity:0}}
+
+    /* ── SCROLL REVEAL ── */
+    .reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
+    .reveal.visible{opacity:1;transform:none;}
+    .reveal-delay-1{transition-delay:0.1s;}
+    .reveal-delay-2{transition-delay:0.2s;}
+    .reveal-delay-3{transition-delay:0.3s;}
+    .reveal-delay-4{transition-delay:0.4s;}
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:1024px){
+      .collection-grid.wide{grid-template-columns:repeat(3,1fr);}
+      .process-steps{grid-template-columns:repeat(2,1fr);}
+      .footer-top{grid-template-columns:1fr 1fr;}
+    }
+    @media(max-width:768px){
+      .nav-links,.nav-cta{display:none;}
+      .hamburger{display:flex;}
+      #about{grid-template-columns:1fr;}
+      .about-image-wrap{height:60vw;}
+      .about-css-img{min-height:unset;height:100%;}
+      .collection-grid,.collection-grid.wide{grid-template-columns:repeat(2,1fr);}
+      .services-header{grid-template-columns:1fr;gap:2rem;}
+      .services-grid{grid-template-columns:1fr;}
+      .contact-inner{grid-template-columns:1fr;gap:3rem;}
+      .form-row{grid-template-columns:1fr;}
+      .process-steps{grid-template-columns:1fr;}
+      .about-stats{grid-template-columns:repeat(2,1fr);}
+      .footer-top{grid-template-columns:1fr;}
+      .hero-content{padding:0 6vw;}
+    }
+    @media(max-width:480px){
+      .collection-grid,.collection-grid.wide{grid-template-columns:1fr;}
+      .cat-tabs{overflow-x:auto;justify-content:flex-start;}
+      .cat-tab{flex-shrink:0;}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;}}
+  </style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-brand">TONYCHI</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/2347017014595" target="_blank" class="float-wa" aria-label="Chat on WhatsApp">
+  <div class="float-wa-pulse"></div>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">TONYCHI <span>LUXURY WEARS</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Clients</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/2347017014595" target="_blank" class="nav-cta">Book Now</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#collections" onclick="closeMobile()">Collections</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#testimonials" onclick="closeMobile()">Clients</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="https://wa.me/2347017014595" target="_blank" class="btn-solid" style="margin-top:1rem;">Book on WhatsApp</a>
+</div>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="gold-rule"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Lagos, Nigeria — Est. 2015</p>
+    <h1 class="hero-name">Tony<span class="accent">chi</span><br>Luxury<br>Wears</h1>
+    <p class="hero-tagline">"Dress with Elegance. Live with Distinction."</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/2347017014595?text=Hello%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20TONYCHI%20LUXURY%20WEARS." target="_blank" class="btn-solid">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book Consultation on WhatsApp
+      </a>
+      <a href="#collections" class="btn-primary">View Collections</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about">
+  <div class="about-image-wrap">
+    <div class="about-css-img">
+      <div class="about-figure-label">Master Atelier — Lagos</div>
+    </div>
+  </div>
+  <div class="about-content">
+    <p class="section-label">Our Story</p>
+    <h2 class="section-title">Born in Lagos.<br><em>Dressed for Royalty.</em></h2>
+    <div class="divider"></div>
+    <p>TONYCHI LUXURY WEARS was forged from a singular conviction: that African elegance deserves its own throne in the world of high fashion. Founded in Lagos, Nigeria, we blend centuries-old tailoring mastery with a distinctly African aesthetic soul.</p>
+    <p>Every garment that leaves our atelier is a negotiation between the wearer's vision and our craftsman's hands — sculpted for the body, refined for the occasion, and destined to be remembered.</p>
+    <div class="about-stats">
+      <div><div class="stat-num">500+</div><div class="stat-label">Bespoke Clients</div></div>
+      <div><div class="stat-num">10+</div><div class="stat-label">Years of Craft</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-label">Bespoke Promise</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Bespoke Tailoring</span><span class="marquee-dot"></span><span>African Luxury Identity</span><span class="marquee-dot"></span><span>Agbada Excellence</span><span class="marquee-dot"></span><span>Executive Wears</span><span class="marquee-dot"></span><span>Femme Royale</span><span class="marquee-dot"></span><span>Imperial Collection</span><span class="marquee-dot"></span><span>Lagos — Nigeria</span><span class="marquee-dot"></span><span>Dress with Elegance</span><span class="marquee-dot"></span><span>Live with Distinction</span><span class="marquee-dot"></span>
+    <span>Bespoke Tailoring</span><span class="marquee-dot"></span><span>African Luxury Identity</span><span class="marquee-dot"></span><span>Agbada Excellence</span><span class="marquee-dot"></span><span>Executive Wears</span><span class="marquee-dot"></span><span>Femme Royale</span><span class="marquee-dot"></span><span>Imperial Collection</span><span class="marquee-dot"></span><span>Lagos — Nigeria</span><span class="marquee-dot"></span><span>Dress with Elegance</span><span class="marquee-dot"></span><span>Live with Distinction</span><span class="marquee-dot"></span>
+  </div>
+</div>
+
+<!-- ═══════════════ COLLECTIONS ═══════════════ -->
+<section id="collections">
+  <div class="collections-header reveal">
+    <p class="section-label">The Collections</p>
+    <h2 class="section-title">Wears Worthy of<br><em>Your Moment</em></h2>
+    <div class="divider"></div>
+    <p style="font-family:var(--serif);font-style:italic;color:var(--cream-dim);font-size:1.05rem;max-width:600px;margin:0 auto;">Hover each piece to explore. Click to order directly on WhatsApp.</p>
+  </div>
+
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-tab="executive">Executive Wears</button>
+    <button class="cat-tab" data-tab="femme">Femme Royale</button>
+    <button class="cat-tab" data-tab="imperial">Imperial Collection</button>
+    <button class="cat-tab" data-tab="occasion">Occasion Wear</button>
+    <button class="cat-tab" data-tab="bespoke">Custom / Bespoke</button>
+  </div>
+
+  <!-- EXECUTIVE WEARS -->
+  <div class="cat-panel active" id="tab-executive">
+    <div class="collection-grid">
+      <div class="collection-card reveal">
+        <div class="css-fashion cf-exec1"><div class="shimmer-line"></div><div class="img-label">The Diplomat</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">Signature</div>
+        <div class="card-info">
+          <h3>The Diplomat</h3>
+          <p>Three-piece executive suit, hand-finished</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20The%20Diplomat%20suit" target="_blank" class="card-btn">Order via WhatsApp</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-1">
+        <div class="css-fashion cf-agbada"><div class="shimmer-line"></div><div class="img-label">Royal Agbada</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <h3>Royal Agbada</h3>
+          <p>Gold-embroidered traditional luxury agbada</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20the%20Royal%20Agbada" target="_blank" class="card-btn">Order via WhatsApp</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-2">
+        <div class="css-fashion cf-blazer"><div class="shimmer-line"></div><div class="img-label">The Visionary</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">New</div>
+        <div class="card-info">
+          <h3>The Visionary</h3>
+          <p>Modern slim blazer with African accent trim</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20The%20Visionary%20blazer" target="_blank" class="card-btn">Order via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEMME ROYALE -->
+  <div class="cat-panel" id="tab-femme">
+    <div class="collection-grid">
+      <div class="collection-card reveal">
+        <div class="css-fashion cf-gown"><div class="shimmer-line"></div><div class="img-label">Empress Gown</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">Signature</div>
+        <div class="card-info">
+          <h3>Empress Gown</h3>
+          <p>Floor-length gold-accented evening gown</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20the%20Empress%20Gown" target="_blank" class="card-btn">Order via WhatsApp</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-1">
+        <div class="css-fashion cf-asooke"><div class="shimmer-line"></div><div class="img-label">Aso-Oke Royale</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <h3>Aso-Oke Royale</h3>
+          <p>Contemporary Aso-Oke fused with modern silhouette</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Aso-Oke%20Royale" target="_blank" class="card-btn">Order via WhatsApp</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-2">
+        <div class="css-fashion cf-evening"><div class="shimmer-line"></div><div class="img-label">La Femme Noire</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">New</div>
+        <div class="card-info">
+          <h3>La Femme Noire</h3>
+          <p>Black velvet sculpted evening silhouette</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20La%20Femme%20Noire" target="_blank" class="card-btn">Order via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPERIAL COLLECTION -->
+  <div class="cat-panel" id="tab-imperial">
+    <div class="collection-grid wide">
+      <div class="collection-card reveal">
+        <div class="css-fashion cf-imperial1"><div class="shimmer-line"></div><div class="img-label">The Sovereign</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">Imperial</div>
+        <div class="card-info">
+          <h3>The Sovereign</h3>
+          <p>Signature statement piece — limited release</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20The%20Sovereign" target="_blank" class="card-btn">Enquire Now</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-1">
+        <div class="css-fashion cf-noir"><div class="shimmer-line"></div><div class="img-label">Noir Opulence</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <h3>Noir Opulence</h3>
+          <p>Midnight black with 24k thread detailing</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Noir%20Opulence" target="_blank" class="card-btn">Enquire Now</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-2">
+        <div class="css-fashion cf-gold-asc"><div class="shimmer-line"></div><div class="img-label">Gold Ascendancy</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <h3>Gold Ascendancy</h3>
+          <p>Head-to-toe gold luxury statement ensemble</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Gold%20Ascendancy" target="_blank" class="card-btn">Enquire Now</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-3">
+        <div class="css-fashion cf-afrocouture"><div class="shimmer-line"></div><div class="img-label">Afro-Couture I</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">Exclusive</div>
+        <div class="card-info">
+          <h3>Afro-Couture I</h3>
+          <p>The pinnacle of African couture artistry</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Afro-Couture%20I" target="_blank" class="card-btn">Enquire Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OCCASION WEAR -->
+  <div class="cat-panel" id="tab-occasion">
+    <div class="collection-grid">
+      <div class="collection-card reveal">
+        <div class="css-fashion cf-wedding"><div class="shimmer-line"></div><div class="img-label">Wedding Court</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-badge">Wedding</div>
+        <div class="card-info">
+          <h3>The Wedding Court</h3>
+          <p>Full bridal & groom ensembles, head to toe</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Wedding%20wear" target="_blank" class="card-btn">Book Consultation</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-1">
+        <div class="css-fashion cf-gala"><div class="shimmer-line"></div><div class="img-label">Gala Prestige</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <h3>Gala Prestige</h3>
+          <p>Award nights, state events & red carpet</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Gala%20Prestige" target="_blank" class="card-btn">Book Consultation</a>
+        </div>
+      </div>
+      <div class="collection-card reveal reveal-delay-2">
+        <div class="css-fashion cf-asoebi"><div class="shimmer-line"></div><div class="img-label">Aso-Ebi Elite</div></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <h3>Aso-Ebi Elite</h3>
+          <p>Coordinated luxury aso-ebi for family & events</p>
+          <a href="https://wa.me/2347017014595?text=I'm%20interested%20in%20Aso-Ebi%20Elite" target="_blank" class="card-btn">Book Consultation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BESPOKE -->
+  <div class="cat-panel" id="tab-bespoke">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:1000px;margin:0 auto;">
+      <div style="position:relative;overflow:hidden;aspect-ratio:1/1;">
+        <div class="cf-bespoke">
+          <div class="shimmer-line"></div>
+          <div style="position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);font-family:var(--serif);font-size:0.85rem;font-style:italic;color:rgba(201,168,76,0.5);white-space:nowrap;">The Atelier</div>
+        </div>
+      </div>
+      <div style="background:var(--panel);padding:4rem 3.5rem;display:flex;flex-direction:column;justify-content:center;">
+        <p class="section-label">Fully Custom</p>
+        <h3 class="section-title" style="font-size:clamp(1.8rem,3vw,2.8rem);">The Art of<br><em>Bespoke</em></h3>
+        <div class="divider"></div>
+        <p style="font-family:var(--serif);font-size:1.05rem;font-weight:300;line-height:1.85;color:var(--cream-dim);margin-bottom:1.5rem;">Every bespoke commission begins with a conversation. We take 17 precise measurements, study your lifestyle, and design an entirely original garment — yours alone, never repeated.</p>
+        <ul style="list-style:none;margin-bottom:2.5rem;">
+          <li style="display:flex;align-items:center;gap:0.8rem;padding:0.5rem 0;border-bottom:1px solid rgba(201,168,76,0.1);font-size:0.82rem;color:var(--cream-dim);"><span style="color:var(--gold);">✦</span>Personal measurement session (Lagos atelier)</li>
+          <li style="display:flex;align-items:center;gap:0.8rem;padding:0.5rem 0;border-bottom:1px solid rgba(201,168,76,0.1);font-size:0.82rem;color:var(--cream-dim);"><span style="color:var(--gold);">✦</span>Fabric selection from premium collections</li>
+          <li style="display:flex;align-items:center;gap:0.8rem;padding:0.5rem 0;border-bottom:1px solid rgba(201,168,76,0.1);font-size:0.82rem;color:var(--cream-dim);"><span style="color:var(--gold);">✦</span>2–3 fitting sessions for perfection</li>
+          <li style="display:flex;align-items:center;gap:0.8rem;padding:0.5rem 0;font-size:0.82rem;color:var(--cream-dim);"><span style="color:var(--gold);">✦</span>Delivery in 10–21 business days</li>
+        </ul>
+        <a href="https://wa.me/2347017014595?text=I'd%20like%20to%20commission%20a%20bespoke%20outfit%20from%20TONYCHI" target="_blank" class="btn-primary">Start My Bespoke Order</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="collection-cta reveal">
+    <p style="font-family:var(--serif);font-style:italic;color:var(--cream-dim);margin-bottom:1.5rem;font-size:1.1rem;">Each piece crafted to move with you, speak before you do, and linger long after you've left the room.</p>
+    <a href="https://wa.me/2347017014595?text=I'd%20like%20to%20explore%20TONYCHI%20collections" target="_blank" class="btn-primary">Explore All Collections on WhatsApp</a>
+  </div>
+</section>
+
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<section id="services">
+  <div class="services-inner">
+    <div class="services-header">
+      <div class="reveal">
+        <p class="section-label">What We Offer</p>
+        <h2 class="section-title">Services Crafted<br><em>for the Discerning</em></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p>From the first thread to the final stitch, every TONYCHI service is an act of devotion to the art of dressing well. We serve clients who understand that true luxury is never rushed.</p>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <h3>Bespoke Tailoring</h3>
+        <p>Fully custom garments built from a blank canvas. We take 17 measurements, source premium fabrics, and craft pieces that fit your body like a second skin.</p>
+        <ul><li>Suits, agbada, native wears</li><li>Premium fabric sourcing</li><li>Multiple fittings included</li></ul>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">02</div>
+        <h3>Ready-to-Wear Luxury</h3>
+        <p>Our curated ready-to-wear line offers the TONYCHI aesthetic in pieces designed for those who demand immediate elegance. Each item is limited run — never mass-produced.</p>
+        <ul><li>Limited edition pieces</li><li>Executive & occasion wear</li><li>Available for immediate order</li></ul>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">03</div>
+        <h3>Personal Styling</h3>
+        <p>A dedicated TONYCHI stylist will assess your wardrobe, lifestyle, and goals — then curate a complete visual identity that communicates who you are before you speak.</p>
+        <ul><li>Wardrobe audit & curation</li><li>Occasion-specific styling</li><li>Executive image consulting</li></ul>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-num">04</div>
+        <h3>Event Dressing</h3>
+        <p>From weddings to state galas, TONYCHI provides full event dressing services for individuals, wedding parties, and corporate delegations who treat every event as a stage.</p>
+        <ul><li>Wedding & bridal parties</li><li>Corporate & political events</li><li>Coordinated aso-ebi packages</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PROCESS ═══════════════ -->
+<section id="process">
+  <div class="process-inner">
+    <div class="reveal" style="text-align:center;">
+      <p class="section-label">How It Works</p>
+      <h2 class="section-title">The TONYCHI<br><em>Experience</em></h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal"><div class="step-num">01</div><h3>Consultation</h3><p>Begin with a WhatsApp or in-person consultation. We listen deeply to your vision, occasion, and personal aesthetic before a single measurement is taken.</p></div>
+      <div class="process-step reveal reveal-delay-1"><div class="step-num">02</div><h3>Design & Fabric</h3><p>We sketch your garment and present fabric options from our premium collection. You choose; we refine until the design is exactly right.</p></div>
+      <div class="process-step reveal reveal-delay-2"><div class="step-num">03</div><h3>Craft & Fitting</h3><p>Our master tailors construct your garment with obsessive precision. You attend 2–3 fittings to ensure every seam, every angle is perfection.</p></div>
+      <div class="process-step reveal reveal-delay-3"><div class="step-num">04</div><h3>Delivery</h3><p>Your finished garment is pressed, packaged in TONYCHI presentation, and delivered — ready to announce your arrival before you say a word.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+<section id="testimonials">
+  <div class="testimonials-inner">
+    <p class="section-label reveal">Client Voices</p>
+    <h2 class="section-title reveal"><em>What Our Clients</em><br>Say About TONYCHI</h2>
+    <div class="divider reveal"></div>
+    <div class="testimonial-slider">
+      <div class="testimonial-slide active">
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">TONYCHI dressed me for my coronation ceremony and I received more compliments on my outfit than anything else that day. The craftsmanship is simply beyond anything I have experienced in Lagos or abroad.</p>
+        <div class="testimonial-author">Chief Adeyemi Olanrewaju</div>
+        <div class="testimonial-role">Traditional Ruler — Ogun State</div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">As a CEO, my wardrobe is a strategic asset. TONYCHI understood this instinctively. Every suit they have made for me commands a room. I no longer walk into boardrooms — I arrive.</p>
+        <div class="testimonial-author">Mrs. Funke Adeyinka-Balogun</div>
+        <div class="testimonial-role">CEO — Stellar Group Nigeria</div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">My bridal party outfits were the talk of the entire wedding. TONYCHI took my vision and turned it into something that felt African, royal, and entirely original. I cried when I first saw them.</p>
+        <div class="testimonial-author">Amaka Osei-Mensah</div>
+        <div class="testimonial-role">Client — Wedding Collection, 2024</div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">I've worn Armani, Zegna, and Gucci — but there is something about a TONYCHI suit that none of them can replicate: it knows who I am. The fit, the fabric, the finish — it is Nigeria's finest.</p>
+        <div class="testimonial-author">Emeka Obiora</div>
+        <div class="testimonial-role">Investment Banker — Lagos</div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn" id="prevBtn">&#8592;</button>
+      <div class="slider-dots" id="sliderDots">
+        <div class="slider-dot active"></div><div class="slider-dot"></div><div class="slider-dot"></div><div class="slider-dot"></div>
+      </div>
+      <button class="slider-btn" id="nextBtn">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Let's Dress<br><em>Your Next Chapter</em></h2>
+      <div class="divider"></div>
+      <p>Every great wardrobe begins with a single conversation. Reach out — we are here, and we are listening.</p>
+      <div class="contact-detail">
+        <div class="contact-icon">✉</div>
+        <div class="contact-detail-text"><label>Email</label><a href="mailto:tonychi77@gmail.com">tonychi77@gmail.com</a></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <div class="contact-detail-text"><label>WhatsApp</label><a href="https://wa.me/2347017014595" target="_blank">+234 701 701 4595</a></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-icon">📍</div>
+        <div class="contact-detail-text"><label>Location</label><span>Lagos, Nigeria</span></div>
+      </div>
+      <a href="https://wa.me/2347017014595?text=Hello%20TONYCHI%2C%20I'd%20like%20to%20schedule%20a%20consultation." target="_blank" class="wa-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Message Us on WhatsApp
+      </a>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <p class="section-label" style="margin-bottom:2rem;">Send a Message</p>
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>Full Name</label><input type="text" id="fname" placeholder="Your full name"/></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="femail" placeholder="your@email.com"/></div>
+        </div>
+        <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" id="fphone" placeholder="+234 000 000 0000"/></div>
+        <div class="form-group">
+          <label>Service Interested In</label>
+          <select id="fservice">
+            <option value="">Select a service...</option>
+            <option>Bespoke Tailoring</option>
+            <option>Ready-to-Wear</option>
+            <option>Personal Styling</option>
+            <option>Event Dressing / Wedding</option>
+            <option>Executive Wears</option>
+            <option>Imperial Collection</option>
+            <option>Other Enquiry</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Your Message</label><textarea id="fmessage" placeholder="Tell us about your occasion, style preferences, timeline..." rows="5"></textarea></div>
+        <div>
+          <button class="btn-primary" onclick="submitForm()">Send Message &rarr;</button>
+          <p class="form-note">We typically respond within 2–4 hours during business hours.</p>
+          <div class="form-success" id="formSuccess">✦ Thank you. Your message has been received. A TONYCHI representative will be in touch shortly.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo">TONYCHI <span>LUXURY WEARS</span></a>
+      <p>"Dress with Elegance.<br>Live with Distinction."</p>
+      <p style="margin-top:1rem;font-style:normal;font-size:0.78rem;color:rgba(216,208,192,0.45);">Lagos, Nigeria</p>
+    </div>
+    <div class="footer-col">
+      <h4>Collections</h4>
+      <ul><li><a href="#collections">Executive Wears</a></li><li><a href="#collections">Femme Royale</a></li><li><a href="#collections">Imperial Collection</a></li><li><a href="#collections">Occasion Wear</a></li><li><a href="#collections">Custom Bespoke</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul><li><a href="#services">Bespoke Tailoring</a></li><li><a href="#services">Ready-to-Wear</a></li><li><a href="#services">Personal Styling</a></li><li><a href="#services">Event Dressing</a></li><li><a href="#process">Our Process</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul><li><a href="mailto:tonychi77@gmail.com">tonychi77@gmail.com</a></li><li><a href="https://wa.me/2347017014595" target="_blank">WhatsApp: +234 701 701 4595</a></li><li><a href="#contact">Send a Message</a></li><li><a href="#about">About TONYCHI</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">&copy; 2025 TONYCHI LUXURY WEARS. Lagos, Nigeria. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+      <a href="https://wa.me/2347017014595" target="_blank">WhatsApp</a>
+      <a href="mailto:tonychi77@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('load',()=>setTimeout(()=>document.getElementById('loader').classList.add('hidden'),1800));
+  const navbar=document.getElementById('navbar');
+  window.addEventListener('scroll',()=>navbar.classList.toggle('scrolled',window.scrollY>60));
+  document.getElementById('hamburger').addEventListener('click',()=>{document.getElementById('mobileMenu').classList.add('open');document.body.style.overflow='hidden';});
+  document.getElementById('mobileClose').addEventListener('click',closeMobile);
+  function closeMobile(){document.getElementById('mobileMenu').classList.remove('open');document.body.style.overflow='';}
+  document.querySelectorAll('.cat-tab').forEach(tab=>{
+    tab.addEventListener('click',function(){
+      document.querySelectorAll('.cat-tab').forEach(t=>t.classList.remove('active'));
+      document.querySelectorAll('.cat-panel').forEach(p=>p.classList.remove('active'));
+      this.classList.add('active');
+      const t=document.getElementById('tab-'+this.dataset.tab);
+      if(t)t.classList.add('active');
+    });
+  });
+  let current=0;
+  const slides=document.querySelectorAll('.testimonial-slide');
+  const dots=document.querySelectorAll('.slider-dot');
+  function goTo(n){slides[current].classList.remove('active');dots[current].classList.remove('active');current=(n+slides.length)%slides.length;slides[current].classList.add('active');dots[current].classList.add('active');}
+  document.getElementById('nextBtn').addEventListener('click',()=>goTo(current+1));
+  document.getElementById('prevBtn').addEventListener('click',()=>goTo(current-1));
+  dots.forEach((dot,i)=>dot.addEventListener('click',()=>goTo(i)));
+  setInterval(()=>goTo(current+1),5500);
+  const ro=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+  function submitForm(){
+    const name=document.getElementById('fname').value.trim();
+    const email=document.getElementById('femail').value.trim();
+    const service=document.getElementById('fservice').value;
+    const message=document.getElementById('fmessage').value.trim();
+    if(!name||!email){alert('Please enter your name and email.');return;}
+    const wa=`https://wa.me/2347017014595?text=Hello%20TONYCHI%2C%20my%20name%20is%20${encodeURIComponent(name)}.%20Service%3A%20${encodeURIComponent(service||'General%20Enquiry')}.%20Message%3A%20${encodeURIComponent(message)}`;
+    document.getElementById('formSuccess').style.display='block';
+    setTimeout(()=>window.open(wa,'_blank'),1200);
+  }
+</script>
+</body>
+</html>
